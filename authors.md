@@ -17,6 +17,9 @@
 - **Júlia Nascimento Barreto**. Author.
   [](https://orcid.org/0009-0004-2851-7770)
 
+- **Hortênsia Nunes Braz de Oliveira**. Author.
+  [](https://orcid.org/0009-0002-3638-7211)
+
 - **Niels Wouda**. Contributor, copyright holder.  
   author of the vendored PyVRP C++ core
 
@@ -56,13 +59,14 @@ doi:10.1287/ijoc.2023.0055
     }
 
 Leite A, Wasiliew M, Vasconcelos H, Amorim C, Bezerra D, Nascimento
-Barreto J (2026). *vrpr: Vehicle Routing Problem Solver Built on PyVRP*.
-R package version 0.2.3. Bundles the C++ core of PyVRP and ports its
-search loop to R, <https://github.com/StrategicProjects/vrpr>.
+Barreto J, Nunes Braz de Oliveira H (2026). *vrpr: Vehicle Routing
+Problem Solver Built on PyVRP*. R package version 0.2.3. Bundles the C++
+core of PyVRP and ports its search loop to R,
+<https://github.com/StrategicProjects/vrpr>.
 
     @Manual{vrpr,
       title = {{vrpr}: Vehicle Routing Problem Solver Built on {PyVRP}},
-      author = {André Leite and Marcos Wasiliew and Hugo Vasconcelos and Carlos Amorim and Diogo Bezerra and Júlia {Nascimento Barreto}},
+      author = {André Leite and Marcos Wasiliew and Hugo Vasconcelos and Carlos Amorim and Diogo Bezerra and Júlia {Nascimento Barreto} and Hortênsia {Nunes Braz de Oliveira}},
       year = {2026},
       note = {R package version 0.2.3. Bundles the C++ core of PyVRP and ports its search loop to R},
       url = {https://github.com/StrategicProjects/vrpr},
